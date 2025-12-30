@@ -1,0 +1,56 @@
+node_modules
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+process.env
+
+# Build output
+dist
+build
+
+# Wrappers
+wrapper.js
+
+# Misc
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs and editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Testing frameworks
+coverage
+*.test
+*.spec
+
+# Optional npm cache clean
+.npm
+
+# Optional REPL history
+.node_repl_history
